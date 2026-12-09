@@ -1,0 +1,75 @@
+{
+  "victim": "0xf1f1f1f1f1f1f1f1f1f1f1f1f1f1f1f10000000e",
+  "counterparty": "0xf1f1f1f1f1f1f1f1f1f1f1f1f1f1f1f10000000c",
+  "capturedAt": 1796292439520,
+  "counterpartyFills": [
+    {
+      "coin": "APE",
+      "px": "0.05088",
+      "sz": "208.6",
+      "side": "B",
+      "time": 1796285779204,
+      "startPosition": "220533.2",
+      "dir": "Open Long",
+      "closedPnl": "0.0",
+      "hash": "0xf1f1f1f1f1f1f1f1f1f1f1f1f1f1f1f10000000d7cd6f2f0e9cdf73ba0d7ae08",
+      "oid": 622954981809,
+      "crossed": false,
+      "fee": "0.0",
+      "tid": 639359481645928,
+      "liquidation": {
+        "liquidatedUser": "0xf1f1f1f1f1f1f1f1f1f1f1f1f1f1f1f10000000e",
+        "markPx": "0.05098",
+        "method": "market"
+      },
+      "feeToken": "USDC",
+      "twapId": null
+    }
+  ],
+  "victimFills": [
+    {
+      "coin": "APE",
+      "px": "0.05088",
+      "sz": "208.6",
+      "side": "A",
+      "time": 1796285779204,
+      "startPosition": "7567.5",
+      "dir": "Close Long",
+      "closedPnl": "-1.357986",
+      "hash": "0xf1f1f1f1f1f1f1f1f1f1f1f1f1f1f1f10000000d7cd6f2f0e9cdf73ba0d7ae08",
+      "oid": 622954998116,
+      "crossed": true,
+      "fee": "0.004585",
+      "tid": 639359481645928,
+      "liquidation": {
+        "liquidatedUser": "0xf1f1f1f1f1f1f1f1f1f1f1f1f1f1f1f10000000e",
+        "markPx": "0.05098",
+        "method": "market"
+      },
+      "feeToken": "USDC",
+      "twapId": null
+    },
+    {
+      "coin": "APE",
+      "px": "0.05088",
+      "sz": "7358.9",
+      "side": "A",
+      "time": 1796285779204,
+      "startPosition": "7358.9",
+      "dir": "Close Long",
+      "closedPnl": "-47.906439",
+      "hash": "0xf1f1f1f1f1f1f1f1f1f1f1f1f1f1f1f10000000d7cd6f2f0e9cdf73ba0d7ae08",
+      "oid": 622954998116,
+      "crossed": true,
+      "fee": "0.161749",
+      "tid": 384208218188354,
+      "liquidation": {
+        "liquidatedUser": "0xf1f1f1f1f1f1f1f1f1f1f1f1f1f1f1f10000000e",
+        "markPx": "0.05098",
+        "method": "market"
+      },
+      "feeToken": "USDC",
+      "twapId": null
+    }
+  ]
+}

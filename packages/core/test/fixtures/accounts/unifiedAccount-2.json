@@ -1,0 +1,89 @@
+{
+  "mode": "unifiedAccount",
+  "user": "0xf1f1f1f1f1f1f1f1f1f1f1f1f1f1f1f100000003",
+  "capturedAt": 1796292402032,
+  "states": {
+    "": {
+      "marginSummary": {
+        "accountValue": "46676.67164",
+        "totalNtlPos": "1571863.395367",
+        "totalRawUsd": "-1525186.7237269999",
+        "totalMarginUsed": "47967.941896"
+      },
+      "crossMarginSummary": {
+        "accountValue": "46676.67164",
+        "totalNtlPos": "1571863.395367",
+        "totalRawUsd": "-1525186.7237269999",
+        "totalMarginUsed": "47967.941896"
+      },
+      "crossMaintenanceMarginUsed": "23983.970948",
+      "withdrawable": "0.0",
+      "assetPositions": [
+        {
+          "type": "oneWay",
+          "position": {
+            "coin": "BTC",
+            "szi": "18.52813",
+            "leverage": {
+              "type": "cross",
+              "value": 40
+            },
+            "entryPx": "53198.2",
+            "positionValue": "993772.927867",
+            "unrealizedPnl": "8109.227167",
+            "returnOnEquity": "0.3290869761",
+            "liquidationPx": "52395.6264231465",
+            "marginUsed": "24844.323196",
+            "maxLeverage": 40,
+            "cumFunding": {
+              "allTime": "61.854566",
+              "sinceOpen": "-15.794583",
+              "sinceChange": "0.0"
+            }
+          }
+        },
+        {
+          "type": "oneWay",
+          "position": {
+            "coin": "ETH",
+            "szi": "375.9938",
+            "leverage": {
+              "type": "cross",
+              "value": 25
+            },
+            "entryPx": "1529.63",
+            "positionValue": "578090.4675",
+            "unrealizedPnl": "2958.07513",
+            "returnOnEquity": "0.1285823564",
+            "liquidationPx": "1475.9143647245",
+            "marginUsed": "23123.6187",
+            "maxLeverage": 25,
+            "cumFunding": {
+              "allTime": "-141.440921",
+              "sinceOpen": "6.945798",
+              "sinceChange": "0.0"
+            }
+          }
+        }
+      ],
+      "time": 1796292398409
+    }
+  },
+  "spot": {
+    "balances": [
+      {
+        "coin": "USDC",
+        "token": 0,
+        "total": "45616.989843",
+        "hold": "45616.989843",
+        "entryNtl": "0.0"
+      }
+    ],
+    "tokenToAvailableAfterMaintenance": [
+      [
+        0,
+        "21649.084871"
+      ]
+    ]
+  }
+}

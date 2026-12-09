@@ -1,0 +1,328 @@
+{
+  "mode": "portfolioMargin",
+  "user": "0xf1f1f1f1f1f1f1f1f1f1f1f1f1f1f1f10000000a",
+  "capturedAt": 1796292428271,
+  "states": {
+    "": {
+      "marginSummary": {
+        "accountValue": "14158.359121",
+        "totalNtlPos": "104928.13836",
+        "totalRawUsd": "-90769.779239",
+        "totalMarginUsed": "13979.555286"
+      },
+      "crossMarginSummary": {
+        "accountValue": "14158.359121",
+        "totalNtlPos": "104928.13836",
+        "totalRawUsd": "-90769.779239",
+        "totalMarginUsed": "13979.555286"
+      },
+      "crossMaintenanceMarginUsed": "6989.777643",
+      "withdrawable": "1.770335",
+      "assetPositions": [
+        {
+          "type": "oneWay",
+          "position": {
+            "coin": "HYPE",
+            "szi": "903.42",
+            "leverage": {
+              "type": "cross",
+              "value": 10
+            },
+            "entryPx": "66.3968",
+            "positionValue": "54655.10316",
+            "unrealizedPnl": "-5329.102979",
+            "returnOnEquity": "-0.8884176889",
+            "liquidationPx": null,
+            "marginUsed": "5465.510316",
+            "maxLeverage": 10,
+            "cumFunding": {
+              "allTime": "381.799662",
+              "sinceOpen": "228.185591",
+              "sinceChange": "196.351484"
+            }
+          }
+        },
+        {
+          "type": "oneWay",
+          "position": {
+            "coin": "ZEC",
+            "szi": "21.17",
+            "leverage": {
+              "type": "cross",
+              "value": 10
+            },
+            "entryPx": "765.2872",
+            "positionValue": "15405.6207",
+            "unrealizedPnl": "-795.509809",
+            "returnOnEquity": "-0.491021172",
+            "liquidationPx": null,
+            "marginUsed": "1540.56207",
+            "maxLeverage": 10,
+            "cumFunding": {
+              "allTime": "61.627266",
+              "sinceOpen": "61.627266",
+              "sinceChange": "0.0"
+            }
+          }
+        },
+        {
+          "type": "oneWay",
+          "position": {
+            "coin": "LIT",
+            "szi": "14411.0",
+            "leverage": {
+              "type": "cross",
+              "value": 5
+            },
+            "entryPx": "3.226077",
+            "positionValue": "34867.4145",
+            "unrealizedPnl": "-11623.593929",
+            "returnOnEquity": "-1.250090536",
+            "liquidationPx": null,
+            "marginUsed": "6973.4829",
+            "maxLeverage": 5,
+            "cumFunding": {
+              "allTime": "213.114323",
+              "sinceOpen": "194.846522",
+              "sinceChange": "16.912746"
+            }
+          }
+        }
+      ],
+      "time": 1796292424505
+    },
+    "xyz": {
+      "marginSummary": {
+        "accountValue": "10617.844",
+        "totalNtlPos": "160955.01615",
+        "totalRawUsd": "-147858.49115",
+        "totalMarginUsed": "9920.886263"
+      },
+      "crossMarginSummary": {
+        "accountValue": "7709.7549",
+        "totalNtlPos": "155002.17963",
+        "totalRawUsd": "-144813.74373",
+        "totalMarginUsed": "7012.797163"
+      },
+      "crossMaintenanceMarginUsed": "3506.398581",
+      "withdrawable": "6.900571",
+      "assetPositions": [
+        {
+          "type": "oneWay",
+          "position": {
+            "coin": "xyz:XYZ100",
+            "szi": "4.4659",
+            "leverage": {
+              "type": "cross",
+              "value": 30
+            },
+            "entryPx": "27236.5",
+            "positionValue": "121517.139",
+            "unrealizedPnl": "-118.347447",
+            "returnOnEquity": "-0.0291890427",
+            "liquidationPx": "13704.2999477396",
+            "marginUsed": "4050.5713",
+            "maxLeverage": 30,
+            "cumFunding": {
+              "allTime": "219.391084",
+              "sinceOpen": "217.760704",
+              "sinceChange": "0.0"
+            }
+          }
+        },
+        {
+          "type": "oneWay",
+          "position": {
+            "coin": "xyz:NVDA",
+            "szi": "164.223",
+            "leverage": {
+              "type": "cross",
+              "value": 10
+            },
+            "entryPx": "152.25",
+            "positionValue": "24520.13613",
+            "unrealizedPnl": "-482.978649",
+            "returnOnEquity": "-0.1931673927",
+            "liquidationPx": null,
+            "marginUsed": "2452.013613",
+            "maxLeverage": 10,
+            "cumFunding": {
+              "allTime": "97.451573",
+              "sinceOpen": "98.094115",
+              "sinceChange": "0.0"
+            }
+          }
+        },
+        {
+          "type": "oneWay",
+          "position": {
+            "coin": "xyz:SPCX",
+            "szi": "55.74",
+            "leverage": {
+              "type": "cross",
+              "value": 20
+            },
+            "entryPx": "139.0681",
+            "positionValue": "7725.564",
+            "unrealizedPnl": "-26.093008",
+            "returnOnEquity": "-0.0673224008",
+            "liquidationPx": null,
+            "marginUsed": "386.2782",
+            "maxLeverage": 20,
+            "cumFunding": {
+              "allTime": "8.988432",
+              "sinceOpen": "8.988432",
+              "sinceChange": "0.0"
+            }
+          }
+        },
+        {
+          "type": "oneWay",
+          "position": {
+            "coin": "xyz:SOXL",
+            "szi": "141.66",
+            "leverage": {
+              "type": "isolated",
+              "value": 2,
+              "rawUsd": "-3044.74742"
+            },
+            "entryPx": "42.9812",
+            "positionValue": "5952.83652",
+            "unrealizedPnl": "-135.885856",
+            "returnOnEquity": "-0.0446352609",
+            "liquidationPx": "22.6245749274",
+            "marginUsed": "2908.0891",
+            "maxLeverage": 10,
+            "cumFunding": {
+              "allTime": "0.933829",
+              "sinceOpen": "0.933829",
+              "sinceChange": "0.0"
+            }
+          }
+        },
+        {
+          "type": "oneWay",
+          "position": {
+            "coin": "xyz:ANT",
+            "szi": "-10.65",
+            "leverage": {
+              "type": "cross",
+              "value": 10
+            },
+            "entryPx": "115.8922",
+            "positionValue": "1239.3405",
+            "unrealizedPnl": "-5.087736",
+            "returnOnEquity": "-0.0412211838",
+            "liquidationPx": "5420.1798903644",
+            "marginUsed": "123.93405",
+            "maxLeverage": 10,
+            "cumFunding": {
+              "allTime": "-4.455157",
+              "sinceOpen": "0.153785",
+              "sinceChange": "0.0"
+            }
+          }
+        }
+      ],
+      "time": 1796292424721
+    }
+  },
+  "spot": {
+    "portfolioMarginEnabled": true,
+    "balances": [
+      {
+        "coin": "USDC",
+        "token": 0,
+        "total": "72572.23109542",
+        "hold": "24700.35764601",
+        "entryNtl": "0.0",
+        "spotHold": "24805.063368",
+        "ltv": "0.0",
+        "supplied": "47767.16772742"
+      },
+      {
+        "coin": "HYPE",
+        "token": 150,
+        "total": "2.66253",
+        "hold": "0.0",
+        "entryNtl": "0.0",
+        "ltv": "0.65",
+        "supplied": "2.66253"
+      },
+      {
+        "coin": "USDE",
+        "token": 235,
+        "total": "0.03304824",
+        "hold": "0.0",
+        "entryNtl": "0.03304824"
+      },
+      {
+        "coin": "USDT0",
+        "token": 268,
+        "total": "5.10156733",
+        "hold": "-104.88192362",
+        "entryNtl": "5.10156733",
+        "spotHold": "0.0",
+        "ltv": "0.0",
+        "supplied": "5.10156733"
+      },
+      {
+        "coin": "TREAD",
+        "token": 512,
+        "total": "0.01",
+        "hold": "0.0",
+        "entryNtl": "0.00740329"
+      },
+      {
+        "coin": "MAX",
+        "token": 734,
+        "total": "20121.476827",
+        "hold": "0.0",
+        "entryNtl": "0.0"
+      }
+    ],
+    "portfolioMarginRatio": "0.1503758824",
+    "tokenToPortfolioBorrowRatio": [
+      [
+        0,
+        "0.0"
+      ],
+      [
+        268,
+        "0.0"
+      ],
+      [
+        360,
+        "0.0"
+      ]
+    ],
+    "tokenToPortfolioSupplyRatio": [
+      [
+        150,
+        "0.0000026625"
+      ]
+    ],
+    "tokenToAvailableAfterMaintenance": [
+      [
+        0,
+        "59298.4783564"
+      ],
+      [
+        150,
+        "2.66253"
+      ],
+      [
+        197,
+        "0.0"
+      ],
+      [
+        268,
+        "138.22093285"
+      ],
+      [
+        360,
+        "0.0"
+      ]
+    ]
+  }
+}

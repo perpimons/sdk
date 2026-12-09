@@ -1,0 +1,23 @@
+{
+  "name": "@perpimons/sdk",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Raise a Perpimons pet from code: hatch, read pets and boards, trade through the builder code, set medicine rules.",
+  "type": "module",
+  "exports": {
+    ".": "./src/index.ts"
+  },
+  "dependencies": {
+    "@perpimons/core": "workspace:*",
+    "@perpimons/hl": "workspace:*",
+    "viem": "2.58.10"
+  },
+  "license": "MIT",
+  "homepage": "https://perpimons.com",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/perpimons/sdk.git",
+    "directory": "packages/sdk"
+  },
+  "bugs": "https://github.com/perpimons/sdk/issues"
+}

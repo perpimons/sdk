@@ -1,0 +1,27 @@
+{
+  "name": "@perpimons/mcp",
+  "version": "0.1.0",
+  "private": true,
+  "description": "MCP server that lets an AI agent raise a Perpimons pet for the Hyperliquid account it trades.",
+  "type": "module",
+  "bin": {
+    "perpimons-mcp": "./src/main.ts"
+  },
+  "exports": {
+    ".": "./src/index.ts"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "1.32.2",
+    "@perpimons/sdk": "workspace:*",
+    "viem": "2.58.10",
+    "zod": "4.6.7"
+  },
+  "license": "MIT",
+  "homepage": "https://perpimons.com",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/perpimons/sdk.git",
+    "directory": "packages/mcp"
+  },
+  "bugs": "https://github.com/perpimons/sdk/issues"
+}

@@ -1,0 +1,36 @@
+{
+  "name": "perpimons-sdk",
+  "private": true,
+  "version": "0.1.0",
+  "description": "TypeScript packages for building on Perpimons: SDK, MCP server, game rules and Hyperliquid client.",
+  "license": "MIT",
+  "homepage": "https://perpimons.com",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/perpimons/sdk.git"
+  },
+  "bugs": "https://github.com/perpimons/sdk/issues",
+  "workspaces": [
+    "packages/*"
+  ],
+  "scripts": {
+    "typecheck": "tsc -p tsconfig.json --noEmit",
+    "test": "bun test packages"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "1.32.2",
+    "@perpimons/core": "workspace:*",
+    "@perpimons/hl": "workspace:*",
+    "@perpimons/mcp": "workspace:*",
+    "@perpimons/sdk": "workspace:*",
+    "viem": "2.58.10"
+  },
+  "devDependencies": {
+    "@types/bun": "1.4.5",
+    "typescript": "5.9.3"
+  },
+  "packageManager": "bun@1.3.14",
+  "engines": {
+    "bun": ">=1.3"
+  }
+}
