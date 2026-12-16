@@ -7,7 +7,7 @@
     ".": "./src/index.ts"
   },
   "dependencies": {
-    "viem": "2.58.10"
+    "viem": "2.58.13"
   },
   "devDependencies": {
     "fast-check": "4.11.0"
