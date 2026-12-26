@@ -13,7 +13,7 @@
   "dependencies": {
     "@modelcontextprotocol/sdk": "1.32.2",
     "@perpimons/sdk": "workspace:*",
-    "viem": "2.58.10",
+    "viem": "2.58.15",
     "zod": "4.6.7"
   },
   "license": "MIT",

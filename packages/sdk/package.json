@@ -10,7 +10,7 @@
   "dependencies": {
     "@perpimons/core": "workspace:*",
     "@perpimons/hl": "workspace:*",
-    "viem": "2.58.10"
+    "viem": "2.58.15"
   },
   "license": "MIT",
   "homepage": "https://perpimons.com",
