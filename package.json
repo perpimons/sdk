@@ -2,7 +2,7 @@
   "name": "perpimons-sdk",
   "private": true,
   "version": "0.1.0",
-  "description": "TypeScript packages for building on Perpimons: SDK, MCP server, game rules and Hyperliquid client.",
+  "description": "Legacy Perpimons TypeScript SDK, MCP server, game rules and Hyperliquid client.",
   "license": "MIT",
   "homepage": "https://perpimons.com",
   "repository": {

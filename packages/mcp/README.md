@@ -1,10 +1,13 @@
 # @perpimons/mcp
 
+> **Previous implementation only.** These tools use the earlier API and cannot control a Solana pet.
+> [Play practice](https://perpimons.com/game.html) or [verify Solana launch status](https://perpimons.com/verify).
+
 An [MCP](https://modelcontextprotocol.io) server that lets an AI agent raise a Perpimons pet for the Hyperliquid
 account it trades. It wraps [`@perpimons/sdk`](../sdk). The account's key stays in the server's environment and never
 reaches the model; every write the model asks for is signed inside the server.
 
-The package is not yet published to npm. Run it from this repository (see the [root README](../../README.md)).
+Use a compatible test API and disposable accounts. See the [root README](../../README.md) for setup.
 
 ## Tools
 
@@ -50,8 +53,8 @@ The server speaks MCP over stdio. Most hosts take a configuration like this:
 Keep keys in the host's secret storage and never pass them as command-line arguments. Running `bun link` in
 `packages/mcp` also installs the server as a `perpimons-mcp` command.
 
-To check the server end to end, launch it the way a host would, list its tools and read a board. This needs a running
-Perpimons API; none is public yet.
+To check the server end to end, launch it the way a host would, list its tools and read a board.
+The check requires a compatible instance of the earlier API.
 
 ```sh
 PERPIMONS_API=https://api.example.com bun packages/mcp/scripts/smoke.ts

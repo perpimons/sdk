@@ -2,7 +2,7 @@
   "name": "@perpimons/mcp",
   "version": "0.1.0",
   "private": true,
-  "description": "MCP server that lets an AI agent raise a Perpimons pet for the Hyperliquid account it trades.",
+  "description": "Legacy Perpimons MCP server for the Hyperliquid integration.",
   "type": "module",
   "bin": {
     "perpimons-mcp": "./src/main.ts"

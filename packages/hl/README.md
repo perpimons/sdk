@@ -1,5 +1,8 @@
 # @perpimons/hl
 
+> **Previous implementation only.** This exchange client cannot route Phoenix orders.
+> [Play practice](https://perpimons.com/game.html) or [verify Solana launch status](https://perpimons.com/verify).
+
 The Hyperliquid side of Perpimons: public account reads under a shared rate budget, the daily builder fill files that
 settle each day's points, and order routing with the Perpimons builder code.
 
