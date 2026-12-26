@@ -1,7 +1,7 @@
 # Perpimons SDK
 
 > **Previous implementation only.** These packages cannot place Phoenix orders or transact with the Solana game.
-> [Play practice](https://perpimons.com/game.html) or [verify Solana launch status](https://perpimons.com/verify).
+> [Play practice](https://perpimons.com/game.html) or [read about Phoenix fees](https://perpimons.com/stats#fees).
 
 [![CI](https://github.com/perpimons/sdk/actions/workflows/ci.yml/badge.svg)](https://github.com/perpimons/sdk/actions/workflows/ci.yml)
 [![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)

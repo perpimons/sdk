@@ -1,7 +1,7 @@
 # @perpimons/mcp
 
 > **Previous implementation only.** These tools use the earlier API and cannot control a Solana pet.
-> [Play practice](https://perpimons.com/game.html) or [verify Solana launch status](https://perpimons.com/verify).
+> [Play practice](https://perpimons.com/game.html) or [read the player guide](https://perpimons.com/hatch#terminal).
 
 An [MCP](https://modelcontextprotocol.io) server that lets an AI agent raise a Perpimons pet for the Hyperliquid
 account it trades. It wraps [`@perpimons/sdk`](../sdk). The account's key stays in the server's environment and never

@@ -1,7 +1,7 @@
 # @perpimons/core
 
 > **Previous implementation only.** These EVM proofs cannot verify Solana claims.
-> [Play practice](https://perpimons.com/game.html) or [verify Solana launch status](https://perpimons.com/verify).
+> [Play practice](https://perpimons.com/game.html) or [see how daily results would work](https://perpimons.com/stats#epochs).
 
 Pure TypeScript functions for calculating account health, daily points and the Merkle leaves verified
 by the Solidity contracts. Recomputing results requires the original inputs.
