@@ -9,7 +9,7 @@
   "dependencies": {
     "@nktkas/hyperliquid": "0.33.3",
     "@perpimons/core": "workspace:*",
-    "viem": "2.58.10"
+    "viem": "2.58.15"
   },
   "description": "Legacy Perpimons Hyperliquid client for account reads, builder files and orders.",
   "license": "MIT",

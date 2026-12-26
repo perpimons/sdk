@@ -23,7 +23,7 @@
     "@perpimons/hl": "workspace:*",
     "@perpimons/mcp": "workspace:*",
     "@perpimons/sdk": "workspace:*",
-    "viem": "2.58.10"
+    "viem": "2.58.15"
   },
   "devDependencies": {
     "@types/bun": "1.4.5",
