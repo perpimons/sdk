@@ -18,7 +18,7 @@
     "test": "bun test packages"
   },
   "dependencies": {
-    "@modelcontextprotocol/sdk": "1.32.2",
+    "@modelcontextprotocol/sdk": "1.32.3",
     "@perpimons/core": "workspace:*",
     "@perpimons/hl": "workspace:*",
     "@perpimons/mcp": "workspace:*",

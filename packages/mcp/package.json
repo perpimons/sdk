@@ -11,7 +11,7 @@
     ".": "./src/index.ts"
   },
   "dependencies": {
-    "@modelcontextprotocol/sdk": "1.32.2",
+    "@modelcontextprotocol/sdk": "1.32.3",
     "@perpimons/sdk": "workspace:*",
     "viem": "2.58.10",
     "zod": "4.6.7"
