@@ -2,7 +2,7 @@
   "name": "@perpimons/sdk",
   "version": "0.1.0",
   "private": true,
-  "description": "Raise a Perpimons pet from code: hatch, read pets and boards, trade through the builder code, set medicine rules.",
+  "description": "Legacy Perpimons client for the Hyperliquid integration.",
   "type": "module",
   "exports": {
     ".": "./src/index.ts"

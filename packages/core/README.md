@@ -1,7 +1,10 @@
 # @perpimons/core
 
-The Perpimons game rules as plain TypeScript functions with no I/O. The same code computes a pet's health, its daily
-points and the Merkle leaves the contracts verify, so anyone can recompute a day's results from its published inputs.
+> **Previous implementation only.** These EVM proofs cannot verify Solana claims.
+> [Play practice](https://perpimons.com/game.html) or [verify Solana launch status](https://perpimons.com/verify).
+
+Pure TypeScript functions for calculating account health, daily points and the Merkle leaves verified
+by the Solidity contracts. Recomputing results requires the original inputs.
 
 ## Modules
 

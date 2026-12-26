@@ -1,11 +1,14 @@
 # @perpimons/sdk
 
+> **Previous implementation only.** This client uses the earlier API and cannot place Phoenix orders.
+> [Play practice](https://perpimons.com/game.html) or [verify Solana launch status](https://perpimons.com/verify).
+
 A client for the Perpimons API. It hatches an account's pet, reads pets and boards, places Hyperliquid orders through
 the Perpimons builder code and manages medicine rules. Hatches, fee approvals and medicine rules are signed locally by
 the account's main wallet, and orders by that wallet or an API wallet you configure. The exception is medicine: its
 stops are placed by an agent key Perpimons holds (see "Medicine and its agent key").
 
-The package is not yet published to npm. Use it from this repository (see the [root README](../../README.md)).
+Use a compatible test API and disposable accounts. See the [root README](../../README.md) for setup.
 
 ## Read without signing
 
@@ -25,15 +28,19 @@ console.log(await pm.pet("0x1111111111111111111111111111111111111111"));
 PERPIMONS_API=https://api.example.com bun packages/sdk/examples/read.ts [address]
 ```
 
-## Write with the account's wallet
+## Example for the earlier testnet
 
 ```ts
 import { Perpimons } from "@perpimons/sdk";
 import { privateKeyToAccount } from "viem/accounts";
 
-const pm = new Perpimons({ wallet: privateKeyToAccount(process.env.HL_KEY as `0x${string}`), api: process.env.PERPIMONS_API });
+const pm = new Perpimons({
+  wallet: privateKeyToAccount(process.env.HL_KEY as `0x${string}`),
+  api: process.env.PERPIMONS_API,
+  network: "testnet",
+});
 
-await pm.approveFee(30);                                 // once: allow a builder fee of up to 0.03% on every order
+await pm.approveFee(30);                                 // legacy fee limit in tenths of a basis point
 await pm.hatch({ agent: true });                         // once: mark the pet as raised by a bot, permanently
 await pm.order({ coin: "ETH", side: "buy", size: 0.5 }); // a market order through the builder code
 await pm.medicine.arm();                                 // once, before the first medicine rule
@@ -55,12 +62,12 @@ await pm.medicine.set({ triggerHealthBps: 2_000, reduceBps: 5_000, target: "larg
 
 | Method | Description |
 |---|---|
-| `config()` | Builder address, the Perpimons fees, the fee this account has approved, and the network. Cached for a minute. |
+| `config()` | Builder address, the legacy fees, the fee this account has approved, and the network. Cached for a minute. |
 | `network()` | The Hyperliquid network the client signs for. |
-| `approveFee(tenthsBps = 30)` | Approves the builder fee on Hyperliquid, in tenths of a basis point (30 is 0.03%, the Perpimons fee). One approval covers perps and spot; Hyperliquid charges no builder fee on spot buys. |
+| `approveFee(tenthsBps = 30)` | Approves a Hyperliquid builder fee limit in tenths of a basis point. The legacy default is 30. One approval covers perps and spot. Spot buys have no builder fee. |
 | `hatch({ agent?, owner? })` | Signs the hatch and has the API relay it; the relayer pays the gas. The client checks the request is for this account, owner and agent flag, with a deadline under an hour away, before signing. |
 | `pet(address?)` | The current pet and past relics of this or any account. |
-| `order(ticket)` | Places an order at the Perpimons fee, or the approved fee if that is lower. `kind` defaults to `market`; `limit` takes `limitPx` and `tif`. Tickets also accept `clientOrderId` and an `expiresAfter` deadline. |
+| `order(ticket)` | Places an order at the legacy API's configured fee, or the approved fee if that is lower. `kind` defaults to `market`; `limit` takes `limitPx` and `tif`. Tickets also accept `clientOrderId` and an `expiresAfter` deadline. |
 | `medicine.arm()` | Asks Perpimons for a medicine agent key, approves it on Hyperliquid with the main wallet and confirms it. Needed before the first rule. |
 | `medicine.set(rule)` | When health falls to `triggerHealthBps`, cut positions by `reduceBps`. `target` is `largest` (default) or `all`; `maxSlippageBps` defaults to 100; `design` is `trigger` (default, a stop resting on Hyperliquid) or `poll` (the Perpimons service watches health and cuts positions itself, so it depends on that service staying up). |
 | `medicine.list()`, `medicine.delete(ruleId)` | List or remove rules. |

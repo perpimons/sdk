@@ -11,7 +11,7 @@
     "@perpimons/core": "workspace:*",
     "viem": "2.58.10"
   },
-  "description": "Hyperliquid client for Perpimons: rate-budgeted reads, builder fill files and orders with the builder code.",
+  "description": "Legacy Perpimons Hyperliquid client for account reads, builder files and orders.",
   "license": "MIT",
   "homepage": "https://perpimons.com",
   "repository": {

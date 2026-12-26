@@ -12,7 +12,7 @@
   "devDependencies": {
     "fast-check": "4.11.0"
   },
-  "description": "Perpimons game rules: account health, daily points, survival streaks, levels and reward Merkle leaves.",
+  "description": "Legacy Perpimons rules export with EVM reward proofs.",
   "license": "MIT",
   "homepage": "https://perpimons.com",
   "repository": {
