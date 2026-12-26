@@ -1,7 +1,7 @@
 # @perpimons/sdk
 
 > **Previous implementation only.** This client uses the earlier API and cannot place Phoenix orders.
-> [Play practice](https://perpimons.com/game.html) or [verify Solana launch status](https://perpimons.com/verify).
+> [Play practice](https://perpimons.com/game.html) or [review the planned live costs](https://perpimons.com/hatch#live).
 
 A client for the Perpimons API. It hatches an account's pet, reads pets and boards, places Hyperliquid orders through
 the Perpimons builder code and manages medicine rules. Hatches, fee approvals and medicine rules are signed locally by
